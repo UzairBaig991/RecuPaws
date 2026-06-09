@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RescuPaws | Animal Charity Organization</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="loader">
+        <div class="spinner"></div>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo"><i class="fas fa-paw"></i> RescuPaws</a>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#programs">Programs</a></li>
+                <li><a href="#adoption">Adopt</a></li>
+                <li><a href="#donate">Donate</a></li>
+                <li><a href="#volunteer">Volunteer</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="theme-toggle" aria-label="Toggle Theme"><i class="fas fa-moon"></i></button>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header id="hero" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-content scroll-reveal">
+            <h1>Saving Lives, <span class="highlight">One Paw</span> at a Time</h1>
+            <p>Together We Can Protect, Heal, and Rehome Animals in Need.</p>
+            <div class="hero-btns">
+                <a href="#donate" class="btn btn-primary">Donate Now</a>
+                <a href="#adoption" class="btn btn-secondary">Meet Animals</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="section about-section">
+        <div class="container grid-2">
+            <div class="about-img scroll-reveal">
+                <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&q=80&w=600" alt="Rescued Dogs">
+            </div>
+            <div class="about-text scroll-reveal">
+                <span class="sub-title">Who We Are</span>
+                <h2>Our Mission & Vision</h2>
+                <p>Founded with a deep love for all living creatures, RescuPaws dedicates itself to rescuing abused, abandoned, and injured animals. We provide medical attention, rehabilitation, and endless love until they find their forever homes.</p>
+                <p>We believe every animal deserves a second chance at life, safety, and happiness.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section stats-section">
+        <div class="container grid-4">
+            <div class="stat-card scroll-reveal">
+                <i class="fas fa-heartbeat"></i>
+                <h3 class="counter" data-target="2500">0</h3>
+                <p>Animals Rescued</p>
+            </div>
+            <div class="stat-card scroll-reveal">
+                <i class="fas fa-home"></i>
+                <h3 class="counter" data-target="1800">0</h3>
+                <p>Animals Adopted</p>
+            </div>
+            <div class="stat-card scroll-reveal">
+                <i class="fas fa-users"></i>
+                <h3 class="counter" data-target="500">0</h3>
+                <p>Active Volunteers</p>
+            </div>
+            <div class="stat-card scroll-reveal">
+                <i class="fas fa-hand-holding-usd"></i>
+                <h3>$<span class="counter" data-target="100000">0</span></h3>
+                <p>Donations Raised</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="programs" class="section programs-section">
+        <div class="container text-center">
+            <span class="sub-title">What We Do</span>
+            <h2>Our Core Rescue Programs</h2>
+            <div class="grid-4 standard-margin">
+                <div class="card scroll-reveal">
+                    <div class="card-icon">🐕</div>
+                    <h3>Dog Rescue</h3>
+                    <p>Rescuing stray and neglected dogs, providing medical care, socialization, and adoption matchmaking.</p>
+                </div>
+                <div class="card scroll-reveal">
+                    <div class="card-icon">🐈</div>
+                    <h3>Cat Protection</h3>
+                    <p>Safe havens for cats, trap-neuter-return initiatives, and cozy rehabilitation environments.</p>
+                </div>
+                <div class="card scroll-reveal">
+                    <div class="card-icon">🦜</div>
+                    <h3>Bird Rehabilitation</h3>
+                    <p>Treating injured wild and domestic birds, preparing them to take flight safely back to nature.</p>
+                </div>
+                <div class="card scroll-reveal">
+                    <div class="card-icon">🐄</div>
+                    <h3>Farm Care</h3>
+                    <p>Sanctuary living spaces for rescued farm animals to live peacefully away from exploitation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Advanced Adoption Section -->
+    <section id="adoption" class="section adoption-section">
+        <div class="container">
+            <div class="text-center">
+                <span class="sub-title">Meet Our Friends</span>
+                <h2>Animals Waiting For You</h2>
+            </div>
+            
+            <div class="adoption-filters">
+                <input type="text" id="search-input" placeholder="Search by name or breed...">
+                <select id="type-filter">
+                    <option value="all">All Animals</option>
+                    <option value="dog">Dogs</option>
+                    <option value="cat">Cats</option>
+                    <option value="other">Others</option>
+                </select>
+            </div>
+
+            <div class="grid-3 standard-margin" id="animal-grid"></div>
+        </div>
+    </section>
+
+    <section class="section success-section">
+        <div class="container">
+            <div class="text-center">
+                <span class="sub-title">Happy Endings</span>
+                <h2>Transformation Stories</h2>
+            </div>
+            <div class="slider-container standard-margin scroll-reveal">
+                <div class="slider">
+                    <div class="slide active">
+                        <div class="slide-content grid-2">
+                            <img src="https://images.unsplash.com/photo-1534361960057-19889db9621e?auto=format&fit=crop&q=80&w=500" alt="Bella Story">
+                            <div>
+                                <h3>Bella's Incredible Journey</h3>
+                                <p>"Bella was found malnourished and scared on the highway. Thanks to our donors, she received immediate orthopedic surgery and is now thriving with her wonderful new family!"</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <div class="slide-content grid-2">
+                            <img src="https://images.unsplash.com/photo-1606214174585-fe31582d6ee8?auto=format&fit=crop&q=80&w=500" alt="Milo Story">
+                            <div>
+                                <h3>Milo Finds a Home</h3>
+                                <p>"Milo spent months recovering from a severe respiratory issue. Today, he runs a massive backyard and spends his afternoons playing with his two human brothers."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider-controls">
+                    <button id="prev-slide"><i class="fas fa-chevron-left"></i></button>
+                    <button id="next-slide"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="donate" class="section donate-section">
+        <div class="container grid-2">
+            <div class="donate-text scroll-reveal">
+                <span class="sub-title">Support Our Cause</span>
+                <h2>Make a Life-Saving Contribution</h2>
+                <p>Your direct donation funds veterinary medications, nutritious meals, shelter up-keep, and immediate emergency rescues.</p>
+                <div class="progress-container">
+                    <div class="progress-labels">
+                        <span>Fundraising Goal: <strong>$150,000</strong></span>
+                        <span id="progress-percent">0%</span>
+                    </div>
+                    <div class="progress-bar-bg">
+                        <div class="progress-bar" data-goal="66"></div>
+                    </div>
+                </div>
+                <div id="impact-display" class="impact-info"></div>
+            </div>
+            <div class="donate-form-card scroll-reveal">
+                <h3>Select Donation Amount</h3>
+                <div class="amount-buttons">
+                    <button class="amount-btn" data-amount="10">$10</button>
+                    <button class="amount-btn active" data-amount="25">$25</button>
+                    <button class="amount-btn" data-amount="50">$50</button>
+                    <button class="amount-btn" id="custom-btn">Custom</button>
+                </div>
+                <form id="donation-form">
+                    <input type="number" id="custom-amount" placeholder="Enter custom amount ($)" min="1" style="display:none; margin-bottom: 15px;">
+                    <input type="text" placeholder="Full Name" required>
+                    <input type="email" placeholder="Email Address" required>
+                    <button type="submit" class="btn btn-primary full-width">Complete Donation</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section id="volunteer" class="section volunteer-section">
+        <div class="container grid-2">
+            <div class="volunteer-img scroll-reveal">
+                <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&q=80&w=600" alt="Volunteers working">
+            </div>
+            <div class="volunteer-form-container scroll-reveal">
+                <span class="sub-title">Join the Crew</span>
+                <h2>Become a Volunteer</h2>
+                <form id="volunteer-form">
+                    <div class="form-group">
+                        <input type="text" id="vol-name" placeholder="Name" required>
+                        <span class="error-msg">Name must be at least 3 letters long.</span>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="vol-email" placeholder="Email" required>
+                        <span class="error-msg">Please enter a valid email address.</span>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="vol-phone" placeholder="Phone Number" required>
+                        <span class="error-msg">Enter a valid 10-15 digit phone number.</span>
+                    </div>
+                    <select id="vol-skills" required>
+                        <option value="" disabled selected>Select Your Primary Skill</option>
+                        <option value="animal-care">Direct Animal Care & Walking</option>
+                        <option value="events">Event Setup & Fundraising</option>
+                        <option value="marketing">Social Media & Photography</option>
+                    </select>
+                    <button type="submit" class="btn btn-primary">Submit Application</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="section events-section">
+        <div class="container">
+            <div class="text-center">
+                <span class="sub-title">Calendar</span>
+                <h2>Upcoming Community Events</h2>
+            </div>
+            <div class="timeline standard-margin">
+                <div class="timeline-item left scroll-reveal">
+                    <div class="timeline-content">
+                        <span class="date">June 20, 2026</span>
+                        <h3>Summer Adoption Drive</h3>
+                        <p>Meet over 40 shelter animals at Central Park waiting to connect with their loving future families.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right scroll-reveal">
+                    <div class="timeline-content">
+                        <span class="date">July 15, 2026</span>
+                        <h3>Charity Gala Dinner</h3>
+                        <p>An evening dedicated to raising mission critical rescue funds. Special guest speakers and auction included.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="section gallery-section">
+        <div class="container">
+            <div class="text-center">
+                <span class="sub-title">Moments</span>
+                <h2>Photo Gallery</h2>
+            </div>
+            <div class="gallery-grid standard-margin scroll-reveal" id="gallery-grid"></div>
+        </div>
+    </section>
+
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img id="lightbox-img" src="" alt="Popup Preview">
+    </div>
+
+    <section class="section testimonial-section">
+        <div class="container">
+            <div class="text-center">
+                <span class="sub-title">Feedback</span>
+                <h2>What Donors & Volunteers Say</h2>
+            </div>
+            <div class="testimonial-wrapper standard-margin scroll-reveal">
+                <div class="testimonial-track">
+                    <div class="testimonial-card">
+                        <p>"Volunteering here completely changed my relationship with my local community. The staff loves these animals deeply."</p>
+                        <h4>- Sarah Jenkins</h4>
+                    </div>
+                    <div class="testimonial-card">
+                        <p>"Transparent tracking systems let me see exactly how my donation amounts feed and nurture the horses and dogs."</p>
+                        <h4>- Michael Chang</h4>
+                    </div>
+                    <div class="testimonial-card">
+                        <p>"Adopted our beautiful cat Luna from here. The medical health records provided were impeccable."</p>
+                        <h4>- Emma Watson</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section faq-section">
+        <div class="container max-width-700">
+            <div class="text-center">
+                <span class="sub-title">Got Questions?</span>
+                <h2>Frequently Asked Questions</h2>
+            </div>
+            <div class="accordion standard-margin scroll-reveal">
+                <div class="accordion-item">
+                    <button class="accordion-header">How can I donate safely? <i class="fas fa-chevron-down"></i></button>
+                    <div class="accordion-body">
+                        <p>You can donate directly online using our verified platform forms, or arrange wire checks directly through our contact emails.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header">What is the adoption clearance process? <i class="fas fa-chevron-down"></i></button>
+                    <div class="accordion-body">
+                        <p>We process application forms, coordinate a quick video home tour check, and organize a meet-and-greet to ensure a long-term match.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header">Can I choose where my funds are allocated? <i class="fas fa-chevron-down"></i></button>
+                    <div class="accordion-body">
+                        <p>Yes! Custom options allow you to write notes indicating if you want funds specifically assigned to Dog, Cat, or Wildlife divisions.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+        <div class="container grid-2">
+            <div class="contact-info scroll-reveal">
+                <span class="sub-title">Get In Touch</span>
+                <h2>Contact Us Today</h2>
+                <p><i class="fas fa-map-marker-alt"></i> 123 Care Rescue Lane, Rawalpindi, PK</p>
+                <p><i class="fas fa-phone"></i> +92 51 1234567</p>
+                <p><i class="fas fa-envelope"></i> contact@rescupaws.org</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="contact-form-container scroll-reveal">
+                <form id="contact-form">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea placeholder="Message Details..." rows="5" required></textarea>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Partners Section -->
+    <section class="section partners-section">
+        <div class="container text-center">
+            <span class="sub-title">Trusted By</span>
+            <h2>Our Partners & Supporters</h2>
+            <div class="partners-grid">
+                <div class="partner">WWF Pakistan</div>
+                <div class="partner">Blue Cross</div>
+                <div class="partner">Humane Society</div>
+                <div class="partner">PAWS</div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container grid-3">
+            <div>
+                <h3>RescuPaws</h3>
+                <p>Nurturing, defending, and finding wonderful shelter sanctuaries for animals since 2018.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#about">About Our Staff</a></li>
+                    <li><a href="#programs">Rescue Programs</a></li>
+                    <li><a href="#donate">Donation Options</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Stay Updated</h4>
+                <form id="newsletter-form">
+                    <input type="email" id="newsletter-email" placeholder="Your Email" required>
+                    <button type="submit" class="btn btn-sm">Join</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 RescuPaws. Built beautifully for Animal Advocacy. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <button id="back-to-top" aria-label="Back to Top"><i class="fas fa-arrow-up"></i></button>
+    <button id="floating-adopt" class="floating-btn">🐾 Adopt Now</button>
+
+    <!-- Animal Detail Modal -->
+    <div id="animal-modal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <img id="modal-img" src="" alt="">
+            <h2 id="modal-name"></h2>
+            <div id="modal-details"></div>
+            <button class="btn btn-primary full-width" onclick="alert('Thank you! Adoption application started. We will contact you soon.')">Apply to Adopt</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
